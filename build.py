@@ -94,6 +94,11 @@ def salaire(j):
     return f"{s} {j['devise']}{unite.get(j.get('salaire_unite', 'YEAR'), '')}"
 
 
+def salaire_affiche(j):
+    """Montant chiffré, sinon texte libre (ex. « Fixe + commissions attractives ») ; jamais dans les flux."""
+    return salaire(j) or j.get("salaire_texte", "")
+
+
 def description_html(j):
     t = TXT[j["langue"]]
     out = [f"<p>{html.escape(j['resume'])}</p>"]
@@ -156,8 +161,8 @@ def job_page(j):
     meta = [f"<b>{t['lieu']}</b> : {html.escape(lieu(j))}"
             + (f" ({t['teletravail'][j['teletravail']]})" if j.get("teletravail") else ""),
             f"<b>{t['contrat']}</b> : {CONTRATS[j['langue']].get(j['contrat'], j['contrat'])}"]
-    if salaire(j):
-        meta.append(f"<b>{t['salaire']}</b> : {salaire(j)}")
+    if salaire_affiche(j):
+        meta.append(f"<b>{t['salaire']}</b> : {salaire_affiche(j)}")
     if j.get("date_fin"):
         meta.append(f"<b>{t['jusqu']}</b> : {j['date_fin']}")
     meta.append(f"<b>{t['ref']}</b> : {j['ref']}")
@@ -249,7 +254,7 @@ def kit(j):
     t = TXT[j["langue"]]
     lien = url(j)
     mail = CFG["email_candidatures"]
-    sal = salaire(j) or "Selon profil"
+    sal = salaire_affiche(j) or "Selon profil"
     contrat = j.get("type_contrat_local") or CONTRATS[j["langue"]].get(j["contrat"], j["contrat"])
     def puces(key):
         return "\n".join(f"- {x}" for x in j.get(key, []))

@@ -8,8 +8,8 @@ Champs à remplir :
 ```
 Titre : Closer centre d'appels (FR/EN) – 2 postes
 Ville : Marrakech
-Contrat : CDI
-Salaire : 5 000 – 6 000 MAD/mois
+Contrat : Temps plein
+Salaire : Fixe + commissions attractives
 Expérience : 2 ans minimum en vente par téléphone
 E-mail de contact : newstartcvresume@gmail.com
 Date limite : 2026-12-31
@@ -41,7 +41,7 @@ Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
 
 Titre de l'annonce (court) :
 ```
-Closer centre d'appels (FR/EN) – 2 postes – Marrakech – CDI
+Closer centre d'appels (FR/EN) – 2 postes – Marrakech – Temps plein
 ```
 
 Texte :
@@ -69,7 +69,7 @@ Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
 ## LinkedIn (post sur la page New Start et sur ton profil)
 
 ```
-🔎 Nous recrutons : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (CDI)
+🔎 Nous recrutons : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein)
 
 Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels. Fixe + commissions sur les ventes.
 
@@ -78,7 +78,7 @@ Le profil :
 - Français et anglais courants, à l'oral comme à l'écrit
 - Expérience médicale non requise
 
-💰 5 000 – 6 000 MAD/mois
+💰 Fixe + commissions attractives
 📩 CV à newstartcvresume@gmail.com — réf. MC-CLOSER-01
 👉 https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
 
@@ -90,7 +90,7 @@ Le profil :
 ```
 📢 OFFRE D'EMPLOI – Closer centre d'appels (FR/EN) – 2 postes – Marrakech
 
-CDI · 5 000 – 6 000 MAD/mois
+Temps plein · Fixe + commissions attractives
 
 Missions :
 - Rappeler les prospects de la clinique et répondre à leurs questions
@@ -109,7 +109,7 @@ Profil recherché :
 ## WhatsApp (groupes et statut)
 
 ```
-*On recrute* : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (CDI, 5 000 – 6 000 MAD/mois).
+*On recrute* : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein, Fixe + commissions attractives).
 CV à newstartcvresume@gmail.com – réf. MC-CLOSER-01
 Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
 ```

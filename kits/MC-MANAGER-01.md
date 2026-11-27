@@ -8,8 +8,8 @@ Champs à remplir :
 ```
 Titre : Manager centre d'appels (FR/EN)
 Ville : Marrakech
-Contrat : CDI
-Salaire : 7 000 – 8 000 MAD/mois
+Contrat : Temps plein
+Salaire : Fixe + commissions attractives
 Expérience : 3 ans en centre d'appels dont 1 an en encadrement
 E-mail de contact : newstartcvresume@gmail.com
 Date limite : 2026-12-31
@@ -40,7 +40,7 @@ Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
 
 Titre de l'annonce (court) :
 ```
-Manager centre d'appels (FR/EN) – Marrakech – CDI
+Manager centre d'appels (FR/EN) – Marrakech – Temps plein
 ```
 
 Texte :
@@ -67,7 +67,7 @@ Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
 ## LinkedIn (post sur la page New Start et sur ton profil)
 
 ```
-🔎 Nous recrutons : Manager centre d'appels (FR/EN) à Marrakech (CDI)
+🔎 Nous recrutons : Manager centre d'appels (FR/EN) à Marrakech (Temps plein)
 
 Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.
 
@@ -76,7 +76,7 @@ Le profil :
 - Français et anglais courants
 - Expérience médicale non requise
 
-💰 7 000 – 8 000 MAD/mois
+💰 Fixe + commissions attractives
 📩 CV à newstartcvresume@gmail.com — réf. MC-MANAGER-01
 👉 https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
 
@@ -88,7 +88,7 @@ Le profil :
 ```
 📢 OFFRE D'EMPLOI – Manager centre d'appels (FR/EN) – Marrakech
 
-CDI · 7 000 – 8 000 MAD/mois
+Temps plein · Fixe + commissions attractives
 
 Missions :
 - Encadrer et animer l'équipe de closers
@@ -107,7 +107,7 @@ Profil recherché :
 ## WhatsApp (groupes et statut)
 
 ```
-*On recrute* : Manager centre d'appels (FR/EN) à Marrakech (CDI, 7 000 – 8 000 MAD/mois).
+*On recrute* : Manager centre d'appels (FR/EN) à Marrakech (Temps plein, Fixe + commissions attractives).
 CV à newstartcvresume@gmail.com – réf. MC-MANAGER-01
 Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
 ```

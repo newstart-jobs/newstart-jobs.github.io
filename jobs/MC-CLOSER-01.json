@@ -7,15 +7,12 @@
   "ville": "Marrakech",
   "teletravail": "sur_site",
   "contrat": "FULL_TIME",
-  "type_contrat_local": "CDI",
   "devise": "MAD",
   "salaire_unite": "MONTH",
   "date_publication": "2026-11-27",
   "date_fin": "2026-12-31",
   "ref": "MC-CLOSER-01",
   "titre": "Closer centre d'appels (FR/EN) – 2 postes",
-  "salaire_min": 5000,
-  "salaire_max": 6000,
   "experience": "2 ans minimum en vente par téléphone",
   "resume": "Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels. Fixe + commissions sur les ventes.",
   "missions": [
@@ -31,5 +28,6 @@
   "avantages": [
     "Commissions sur les ventes",
     "Formation aux actes de la clinique"
-  ]
+  ],
+  "salaire_texte": "Fixe + commissions attractives"
 }
