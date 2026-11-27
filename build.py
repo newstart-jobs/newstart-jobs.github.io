@@ -264,6 +264,9 @@ def main():
     (OUT / "sitemap.xml").write_text(sitemap(jobs), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    if CFG.get("google_verification"):
+        name = CFG["google_verification"]
+        (OUT / name).write_text(f"google-site-verification: {name}", encoding="utf-8")
     print(f"{len(jobs)} offre(s) publiée(s) dans {OUT}")
 
 
