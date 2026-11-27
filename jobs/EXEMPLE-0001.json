@@ -1,0 +1,33 @@
+{
+  "ref": "EXEMPLE-0001",
+  "statut": "brouillon",
+  "langue": "fr",
+  "titre": "Comptable senior (offre d'exemple)",
+  "client": "",
+  "pays": "CA",
+  "region": "QC",
+  "ville": "Montréal",
+  "teletravail": "hybride",
+  "contrat": "FULL_TIME",
+  "salaire_min": 65000,
+  "salaire_max": 80000,
+  "devise": "CAD",
+  "salaire_unite": "YEAR",
+  "date_publication": "2026-11-27",
+  "date_fin": "2026-12-27",
+  "resume": "Offre d'exemple pour tester le site. À remplacer par une vraie fiche de poste.",
+  "missions": [
+    "Tenir la comptabilité générale et préparer les états financiers mensuels",
+    "Préparer les déclarations de TPS/TVQ",
+    "Travailler avec l'auditeur externe lors de la fin d'exercice"
+  ],
+  "profil": [
+    "5 ans d'expérience en comptabilité",
+    "Titre CPA ou en cours",
+    "Français et anglais"
+  ],
+  "avantages": [
+    "Assurances collectives",
+    "2 jours de télétravail par semaine"
+  ]
+}
