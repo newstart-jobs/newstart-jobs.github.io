@@ -1,0 +1,36 @@
+{
+  "statut": "ouverte",
+  "langue": "fr",
+  "client": "Clinique esthétique (confidentiel)",
+  "pays": "MA",
+  "region": "Marrakech-Safi",
+  "ville": "Marrakech",
+  "teletravail": "sur_site",
+  "contrat": "FULL_TIME",
+  "type_contrat_local": "CDI",
+  "devise": "MAD",
+  "salaire_unite": "MONTH",
+  "date_publication": "2026-11-27",
+  "date_fin": "2026-12-31",
+  "ref": "MC-DIRCO-01",
+  "titre": "Directeur(trice) commercial(e) – clinique esthétique",
+  "salaire_min": 15000,
+  "experience": "7 ans en vente dont 3 ans en management",
+  "formation": "École de commerce (Bac+5)",
+  "resume": "Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Fixe de 15 000 MAD + commissions importantes sur le chiffre d'affaires. Candidats de l'étranger et MRE bienvenus.",
+  "missions": [
+    "Créer et piloter la stratégie commerciale de la clinique",
+    "Encadrer le centre d'appels et travailler avec l'équipe marketing",
+    "Analyser les données de vente et mener des études pour orienter les décisions"
+  ],
+  "profil": [
+    "Diplôme d'école de commerce",
+    "Excellent vendeur, très structuré et à l'aise avec les chiffres",
+    "Connaissance du médical non requise",
+    "Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE"
+  ],
+  "avantages": [
+    "Commissions sur le chiffre d'affaires",
+    "Poste de bras droit de la direction"
+  ]
+}

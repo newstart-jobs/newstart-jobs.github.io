@@ -1,0 +1,34 @@
+{
+  "statut": "ouverte",
+  "langue": "fr",
+  "client": "Clinique esthétique (confidentiel)",
+  "pays": "MA",
+  "region": "Marrakech-Safi",
+  "ville": "Marrakech",
+  "teletravail": "sur_site",
+  "contrat": "FULL_TIME",
+  "type_contrat_local": "CDI",
+  "devise": "MAD",
+  "salaire_unite": "MONTH",
+  "date_publication": "2026-11-27",
+  "date_fin": "2026-12-31",
+  "ref": "MC-MANAGER-01",
+  "titre": "Manager centre d'appels (FR/EN)",
+  "salaire_min": 7000,
+  "salaire_max": 8000,
+  "experience": "3 ans en centre d'appels dont 1 an en encadrement",
+  "resume": "Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.",
+  "missions": [
+    "Encadrer et animer l'équipe de closers",
+    "Suivre les objectifs et les résultats de l'équipe",
+    "Former l'équipe au discours de vente et aux actes de la clinique"
+  ],
+  "profil": [
+    "3 ans minimum en centre d'appels, dont 1 an en encadrement",
+    "Français et anglais courants",
+    "Expérience médicale non requise"
+  ],
+  "avantages": [
+    "Commissions sur les résultats de l'équipe"
+  ]
+}
