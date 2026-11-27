@@ -2,32 +2,36 @@
   "ref": "EXEMPLE-0001",
   "statut": "brouillon",
   "langue": "fr",
-  "titre": "Comptable senior (offre d'exemple)",
+  "titre": "Responsable commercial B2B (offre d'exemple)",
   "client": "",
-  "pays": "CA",
-  "region": "QC",
-  "ville": "Montréal",
-  "teletravail": "hybride",
+  "pays": "MA",
+  "region": "Casablanca-Settat",
+  "ville": "Casablanca",
+  "teletravail": "sur_site",
   "contrat": "FULL_TIME",
-  "salaire_min": 65000,
-  "salaire_max": 80000,
-  "devise": "CAD",
-  "salaire_unite": "YEAR",
+  "type_contrat_local": "CDI",
+  "salaire_min": 15000,
+  "salaire_max": 20000,
+  "devise": "MAD",
+  "salaire_unite": "MONTH",
+  "experience": "5 ans minimum",
+  "formation": "Bac+5 école de commerce ou équivalent",
   "date_publication": "2026-11-27",
   "date_fin": "2026-12-27",
-  "resume": "Offre d'exemple pour tester le site. À remplacer par une vraie fiche de poste.",
+  "resume": "Offre d'exemple pour tester le système. À remplacer par une vraie fiche de poste.",
   "missions": [
-    "Tenir la comptabilité générale et préparer les états financiers mensuels",
-    "Préparer les déclarations de TPS/TVQ",
-    "Travailler avec l'auditeur externe lors de la fin d'exercice"
+    "Développer un portefeuille de clients entreprises sur Casablanca et Rabat",
+    "Négocier et conclure les contrats annuels",
+    "Encadrer une équipe de 3 commerciaux"
   ],
   "profil": [
-    "5 ans d'expérience en comptabilité",
-    "Titre CPA ou en cours",
-    "Français et anglais"
+    "5 ans d'expérience en vente B2B",
+    "Français et arabe courants, anglais apprécié",
+    "Permis B"
   ],
   "avantages": [
-    "Assurances collectives",
-    "2 jours de télétravail par semaine"
+    "Prime sur objectifs",
+    "Voiture de fonction",
+    "Assurance maladie complémentaire"
   ]
 }

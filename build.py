@@ -176,9 +176,11 @@ def index_page(jobs):
         f"<a class='card' href='offres/{j['ref']}.html'><strong>{html.escape(j['titre'])}</strong>"
         f"<br><span class='meta'>{html.escape(lieu(j))} · {CONTRATS[j['langue']].get(j['contrat'], '')}</span></a>"
         for j in jobs) or "<p>Aucune offre ouverte pour le moment.</p>"
-    body = (f"<h1>Offres d'emploi · Jobs</h1><p class='meta'>Canada · États-Unis · Maroc — "
-            f"{len(jobs)} offre(s) ouverte(s)</p>{cards}")
-    return page(f"Offres d'emploi – {CFG['nom']}", body, "fr", desc="Offres d'emploi au Canada, aux États-Unis et au Maroc")
+    pays = " · ".join(PAYS.get(p, p) for p in CFG.get("pays_actifs", PAYS))
+    body = (f"<h1>Offres d'emploi</h1><p class='meta'>{pays} — "
+            f"{len(jobs)} offre(s) ouverte(s)</p>{cards}"
+            f"<p class='note'>Candidatures par e-mail : {CFG['email_candidatures']}</p>")
+    return page(f"Offres d'emploi {pays} – {CFG['nom']}", body, "fr", desc=f"Offres d'emploi {pays} – {CFG['nom']}")
 
 
 def plain(j):
@@ -242,6 +244,44 @@ def generic_feed(jobs):
     return '<?xml version="1.0" encoding="utf-8"?>\n<jobs>' + "".join(items) + "</jobs>\n"
 
 
+def kit(j):
+    """Textes prêts à coller pour les sites sans API (fichier hors du site public)."""
+    t = TXT[j["langue"]]
+    lien = url(j)
+    mail = CFG["email_candidatures"]
+    sal = salaire(j) or "Selon profil"
+    contrat = j.get("type_contrat_local") or CONTRATS[j["langue"]].get(j["contrat"], j["contrat"])
+    def puces(key):
+        return "\n".join(f"- {x}" for x in j.get(key, []))
+    desc = (f"{j['resume']}\n\n{t['missions']} :\n{puces('missions')}\n\n{t['profil']} :\n{puces('profil')}"
+            + (f"\n\n{t['avantages']} :\n{puces('avantages')}" if j.get("avantages") else "")
+            + f"\n\nPour postuler : envoyez votre CV à {mail} avec la référence {j['ref']} en objet.\nDétails : {lien}")
+    tags = " ".join("#" + w for w in ["emploi", "recrutement", "Maroc", j.get("ville", "").replace(" ", "")] if w)
+    champs = (f"Titre : {j['titre']}\nVille : {j.get('ville', '')}\nContrat : {contrat}\nSalaire : {sal}\n"
+              + (f"Expérience : {j['experience']}\n" if j.get("experience") else "")
+              + (f"Formation : {j['formation']}\n" if j.get("formation") else "")
+              + f"E-mail de contact : {mail}\nDate limite : {j.get('date_fin', '')}")
+    out = [f"# Kit de publication — {j['ref']} · {j['titre']}", "",
+           f"Lien de l'offre : {lien}", "",
+           "## Jobsquare.ma / Wzayef / Dreamjob.ma / ANAPEC (formulaire recruteur)", "",
+           "Champs à remplir :", "```", champs, "```", "", "Description :", "```", desc, "```", "",
+           "## Avito (catégorie Emploi et services > Offres d'emploi)", "",
+           "Titre de l'annonce (court) :", "```", f"{j['titre']} – {j.get('ville', '')} – {contrat}", "```", "",
+           "Texte :", "```", desc, "```", "",
+           "## LinkedIn (post sur la page New Start et sur ton profil)", "", "```",
+           f"🔎 Nous recrutons : {j['titre']} à {j.get('ville', '')} ({contrat})\n\n{j['resume']}\n\n"
+           f"Le profil :\n{puces('profil')}\n\n💰 {sal}\n📩 CV à {mail} — réf. {j['ref']}\n👉 {lien}\n\n{tags}",
+           "```", "",
+           "## Facebook (groupes emploi Maroc)", "", "```",
+           f"📢 OFFRE D'EMPLOI – {j['titre']} – {j.get('ville', '')}\n\n{contrat} · {sal}\n\n{t['missions']} :\n{puces('missions')}\n\n"
+           f"{t['profil']} :\n{puces('profil')}\n\n📩 Envoyez votre CV à {mail} (objet : {j['ref']})\n👉 {lien}",
+           "```", "",
+           "## WhatsApp (groupes et statut)", "", "```",
+           f"*On recrute* : {j['titre']} à {j.get('ville', '')} ({contrat}, {sal}).\nCV à {mail} – réf. {j['ref']}\nDétails : {lien}",
+           "```", ""]
+    return "\n".join(out)
+
+
 def sitemap(jobs):
     urls = [f"<url><loc>{BASE}/</loc></url>"] + [
         f"<url><loc>{escape(url(j))}</loc><lastmod>{j['date_publication']}</lastmod></url>" for j in jobs]
@@ -264,6 +304,10 @@ def main():
     (OUT / "sitemap.xml").write_text(sitemap(jobs), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    kits = ROOT / "kits"
+    kits.mkdir(exist_ok=True)
+    for j in jobs:
+        (kits / f"{j['ref']}.md").write_text(kit(j), encoding="utf-8")
     if CFG.get("google_verification"):
         name = CFG["google_verification"]
         (OUT / name).write_text(f"google-site-verification: {name}", encoding="utf-8")

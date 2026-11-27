@@ -3,5 +3,8 @@
   "base_url": "https://newstart-jobs.github.io",
   "email_candidatures": "newstartcvresume@gmail.com",
   "client_confidentiel": "Client confidentiel (via New Start)",
-  "google_verification": "google5579c0336282e1ea.html"
+  "google_verification": "google5579c0336282e1ea.html",
+  "pays_actifs": [
+    "MA"
+  ]
 }
