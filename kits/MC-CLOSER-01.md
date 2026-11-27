@@ -9,7 +9,7 @@ Champs à remplir :
 Titre : Closer centre d'appels (FR/EN) – 2 postes
 Ville : Marrakech
 Contrat : Temps plein
-Salaire : Fixe + commissions attractives
+Salaire : Selon profil
 Expérience : 2 ans minimum en vente par téléphone
 E-mail de contact : newstartcvresume@gmail.com
 Date limite : 2026-12-31
@@ -17,7 +17,7 @@ Date limite : 2026-12-31
 
 Description :
 ```
-Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels. Fixe + commissions sur les ventes.
+Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels.
 
 Missions :
 - Rappeler les prospects de la clinique et répondre à leurs questions
@@ -30,7 +30,6 @@ Profil recherché :
 - Expérience médicale non requise
 
 Avantages :
-- Commissions sur les ventes
 - Formation aux actes de la clinique
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-CLOSER-01 en objet.
@@ -46,7 +45,7 @@ Closer centre d'appels (FR/EN) – 2 postes – Marrakech – Temps plein
 
 Texte :
 ```
-Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels. Fixe + commissions sur les ventes.
+Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels.
 
 Missions :
 - Rappeler les prospects de la clinique et répondre à leurs questions
@@ -59,7 +58,6 @@ Profil recherché :
 - Expérience médicale non requise
 
 Avantages :
-- Commissions sur les ventes
 - Formation aux actes de la clinique
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-CLOSER-01 en objet.
@@ -71,14 +69,14 @@ Détails : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```
 🔎 Nous recrutons : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein)
 
-Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels. Fixe + commissions sur les ventes.
+Clinique esthétique de Marrakech en pleine croissance recrute 2 closers bilingues pour son centre d'appels.
 
 Le profil :
 - 2 ans minimum en vente par téléphone ou en closing
 - Français et anglais courants, à l'oral comme à l'écrit
 - Expérience médicale non requise
 
-💰 Fixe + commissions attractives
+💰 Selon profil
 📩 CV à newstartcvresume@gmail.com — réf. MC-CLOSER-01
 👉 https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 
@@ -90,7 +88,7 @@ Le profil :
 ```
 📢 OFFRE D'EMPLOI – Closer centre d'appels (FR/EN) – 2 postes – Marrakech
 
-Temps plein · Fixe + commissions attractives
+Temps plein · Selon profil
 
 Missions :
 - Rappeler les prospects de la clinique et répondre à leurs questions
@@ -109,7 +107,7 @@ Profil recherché :
 ## WhatsApp (groupes et statut)
 
 ```
-*On recrute* : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein, Fixe + commissions attractives).
+*On recrute* : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein, Selon profil).
 CV à newstartcvresume@gmail.com – réf. MC-CLOSER-01
 Détails : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```

@@ -8,14 +8,13 @@
   "teletravail": "sur_site",
   "contrat": "FULL_TIME",
   "devise": "MAD",
-  "salaire_unite": "MONTH",
   "date_publication": "2026-11-27",
   "date_fin": "2026-12-31",
   "ref": "MC-DIRCO-01",
   "titre": "Directeur(trice) commercial(e) – clinique esthétique",
   "experience": "7 ans en vente dont 3 ans en management",
   "formation": "École de commerce (Bac+5)",
-  "resume": "Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Fixe + commissions attractives sur le chiffre d'affaires. Candidats de l'étranger et MRE bienvenus.",
+  "resume": "Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Candidats de l'étranger et MRE bienvenus.",
   "missions": [
     "Créer et piloter la stratégie commerciale de la clinique",
     "Encadrer le centre d'appels et travailler avec l'équipe marketing",
@@ -28,8 +27,6 @@
     "Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE"
   ],
   "avantages": [
-    "Commissions sur le chiffre d'affaires",
     "Poste de bras droit de la direction"
-  ],
-  "salaire_texte": "Fixe + commissions attractives"
+  ]
 }

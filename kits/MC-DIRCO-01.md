@@ -9,7 +9,7 @@ Champs à remplir :
 Titre : Directeur(trice) commercial(e) – clinique esthétique
 Ville : Marrakech
 Contrat : Temps plein
-Salaire : Fixe + commissions attractives
+Salaire : Selon profil
 Expérience : 7 ans en vente dont 3 ans en management
 Formation : École de commerce (Bac+5)
 E-mail de contact : newstartcvresume@gmail.com
@@ -18,7 +18,7 @@ Date limite : 2026-12-31
 
 Description :
 ```
-Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Fixe + commissions attractives sur le chiffre d'affaires. Candidats de l'étranger et MRE bienvenus.
+Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Candidats de l'étranger et MRE bienvenus.
 
 Missions :
 - Créer et piloter la stratégie commerciale de la clinique
@@ -32,7 +32,6 @@ Profil recherché :
 - Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE
 
 Avantages :
-- Commissions sur le chiffre d'affaires
 - Poste de bras droit de la direction
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-DIRCO-01 en objet.
@@ -48,7 +47,7 @@ Directeur(trice) commercial(e) – clinique esthétique – Marrakech – Temps 
 
 Texte :
 ```
-Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Fixe + commissions attractives sur le chiffre d'affaires. Candidats de l'étranger et MRE bienvenus.
+Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Candidats de l'étranger et MRE bienvenus.
 
 Missions :
 - Créer et piloter la stratégie commerciale de la clinique
@@ -62,7 +61,6 @@ Profil recherché :
 - Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE
 
 Avantages :
-- Commissions sur le chiffre d'affaires
 - Poste de bras droit de la direction
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-DIRCO-01 en objet.
@@ -74,7 +72,7 @@ Détails : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```
 🔎 Nous recrutons : Directeur(trice) commercial(e) – clinique esthétique à Marrakech (Temps plein)
 
-Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Fixe + commissions attractives sur le chiffre d'affaires. Candidats de l'étranger et MRE bienvenus.
+Bras droit de la direction, vous créez la fonction commerciale d'une clinique esthétique de Marrakech. Candidats de l'étranger et MRE bienvenus.
 
 Le profil :
 - Diplôme d'école de commerce
@@ -82,7 +80,7 @@ Le profil :
 - Connaissance du médical non requise
 - Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE
 
-💰 Fixe + commissions attractives
+💰 Selon profil
 📩 CV à newstartcvresume@gmail.com — réf. MC-DIRCO-01
 👉 https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 
@@ -94,7 +92,7 @@ Le profil :
 ```
 📢 OFFRE D'EMPLOI – Directeur(trice) commercial(e) – clinique esthétique – Marrakech
 
-Temps plein · Fixe + commissions attractives
+Temps plein · Selon profil
 
 Missions :
 - Créer et piloter la stratégie commerciale de la clinique
@@ -114,7 +112,7 @@ Profil recherché :
 ## WhatsApp (groupes et statut)
 
 ```
-*On recrute* : Directeur(trice) commercial(e) – clinique esthétique à Marrakech (Temps plein, Fixe + commissions attractives).
+*On recrute* : Directeur(trice) commercial(e) – clinique esthétique à Marrakech (Temps plein, Selon profil).
 CV à newstartcvresume@gmail.com – réf. MC-DIRCO-01
 Détails : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```

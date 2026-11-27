@@ -9,7 +9,7 @@ Champs à remplir :
 Titre : Manager centre d'appels (FR/EN)
 Ville : Marrakech
 Contrat : Temps plein
-Salaire : Fixe + commissions attractives
+Salaire : Selon profil
 Expérience : 3 ans en centre d'appels dont 1 an en encadrement
 E-mail de contact : newstartcvresume@gmail.com
 Date limite : 2026-12-31
@@ -17,7 +17,7 @@ Date limite : 2026-12-31
 
 Description :
 ```
-Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.
+Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers.
 
 Missions :
 - Encadrer et animer l'équipe de closers
@@ -28,9 +28,6 @@ Profil recherché :
 - 3 ans minimum en centre d'appels, dont 1 an en encadrement
 - Français et anglais courants
 - Expérience médicale non requise
-
-Avantages :
-- Commissions sur les résultats de l'équipe
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-MANAGER-01 en objet.
 Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
@@ -45,7 +42,7 @@ Manager centre d'appels (FR/EN) – Marrakech – Temps plein
 
 Texte :
 ```
-Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.
+Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers.
 
 Missions :
 - Encadrer et animer l'équipe de closers
@@ -57,9 +54,6 @@ Profil recherché :
 - Français et anglais courants
 - Expérience médicale non requise
 
-Avantages :
-- Commissions sur les résultats de l'équipe
-
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-MANAGER-01 en objet.
 Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```
@@ -69,14 +63,14 @@ Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```
 🔎 Nous recrutons : Manager centre d'appels (FR/EN) à Marrakech (Temps plein)
 
-Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.
+Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers.
 
 Le profil :
 - 3 ans minimum en centre d'appels, dont 1 an en encadrement
 - Français et anglais courants
 - Expérience médicale non requise
 
-💰 Fixe + commissions attractives
+💰 Selon profil
 📩 CV à newstartcvresume@gmail.com — réf. MC-MANAGER-01
 👉 https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 
@@ -88,7 +82,7 @@ Le profil :
 ```
 📢 OFFRE D'EMPLOI – Manager centre d'appels (FR/EN) – Marrakech
 
-Temps plein · Fixe + commissions attractives
+Temps plein · Selon profil
 
 Missions :
 - Encadrer et animer l'équipe de closers
@@ -107,7 +101,7 @@ Profil recherché :
 ## WhatsApp (groupes et statut)
 
 ```
-*On recrute* : Manager centre d'appels (FR/EN) à Marrakech (Temps plein, Fixe + commissions attractives).
+*On recrute* : Manager centre d'appels (FR/EN) à Marrakech (Temps plein, Selon profil).
 CV à newstartcvresume@gmail.com – réf. MC-MANAGER-01
 Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```

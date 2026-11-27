@@ -8,13 +8,12 @@
   "teletravail": "sur_site",
   "contrat": "FULL_TIME",
   "devise": "MAD",
-  "salaire_unite": "MONTH",
   "date_publication": "2026-11-27",
   "date_fin": "2026-12-31",
   "ref": "MC-MANAGER-01",
   "titre": "Manager centre d'appels (FR/EN)",
   "experience": "3 ans en centre d'appels dont 1 an en encadrement",
-  "resume": "Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers. Fixe + commissions sur les résultats de l'équipe.",
+  "resume": "Clinique esthétique de Marrakech recrute le manager de son futur centre d'appels pour encadrer une équipe de closers.",
   "missions": [
     "Encadrer et animer l'équipe de closers",
     "Suivre les objectifs et les résultats de l'équipe",
@@ -25,8 +24,5 @@
     "Français et anglais courants",
     "Expérience médicale non requise"
   ],
-  "avantages": [
-    "Commissions sur les résultats de l'équipe"
-  ],
-  "salaire_texte": "Fixe + commissions attractives"
+  "avantages": []
 }

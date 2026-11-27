@@ -95,7 +95,7 @@ def salaire(j):
 
 
 def salaire_affiche(j):
-    """Montant chiffré, sinon texte libre (ex. « Fixe + commissions attractives ») ; jamais dans les flux."""
+    """Montant chiffré, sinon texte libre (texte libre) ; jamais dans les flux."""
     return salaire(j) or j.get("salaire_texte", "")
 
 
