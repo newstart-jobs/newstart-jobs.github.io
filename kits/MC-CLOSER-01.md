@@ -1,6 +1,6 @@
 # Kit de publication — MC-CLOSER-01 · Closer centre d'appels (FR/EN) – 2 postes
 
-Lien de l'offre : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+Lien de l'offre : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 
 ## Jobsquare.ma / Wzayef / Dreamjob.ma / ANAPEC (formulaire recruteur)
 
@@ -34,7 +34,7 @@ Avantages :
 - Formation aux actes de la clinique
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-CLOSER-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```
 
 ## Avito (catégorie Emploi et services > Offres d'emploi)
@@ -63,7 +63,7 @@ Avantages :
 - Formation aux actes de la clinique
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-CLOSER-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```
 
 ## LinkedIn (post sur la page New Start et sur ton profil)
@@ -80,7 +80,7 @@ Le profil :
 
 💰 Fixe + commissions attractives
 📩 CV à newstartcvresume@gmail.com — réf. MC-CLOSER-01
-👉 https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 
 #emploi #recrutement #Maroc #Marrakech
 ```
@@ -103,7 +103,7 @@ Profil recherché :
 - Expérience médicale non requise
 
 📩 Envoyez votre CV à newstartcvresume@gmail.com (objet : MC-CLOSER-01)
-👉 https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```
 
 ## WhatsApp (groupes et statut)
@@ -111,5 +111,5 @@ Profil recherché :
 ```
 *On recrute* : Closer centre d'appels (FR/EN) – 2 postes à Marrakech (Temps plein, Fixe + commissions attractives).
 CV à newstartcvresume@gmail.com – réf. MC-CLOSER-01
-Détails : https://newstart-jobs.github.io/offres/MC-CLOSER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-CLOSER-01.html
 ```

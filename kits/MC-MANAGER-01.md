@@ -1,6 +1,6 @@
 # Kit de publication — MC-MANAGER-01 · Manager centre d'appels (FR/EN)
 
-Lien de l'offre : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+Lien de l'offre : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 
 ## Jobsquare.ma / Wzayef / Dreamjob.ma / ANAPEC (formulaire recruteur)
 
@@ -33,7 +33,7 @@ Avantages :
 - Commissions sur les résultats de l'équipe
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-MANAGER-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```
 
 ## Avito (catégorie Emploi et services > Offres d'emploi)
@@ -61,7 +61,7 @@ Avantages :
 - Commissions sur les résultats de l'équipe
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-MANAGER-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```
 
 ## LinkedIn (post sur la page New Start et sur ton profil)
@@ -78,7 +78,7 @@ Le profil :
 
 💰 Fixe + commissions attractives
 📩 CV à newstartcvresume@gmail.com — réf. MC-MANAGER-01
-👉 https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 
 #emploi #recrutement #Maroc #Marrakech
 ```
@@ -101,7 +101,7 @@ Profil recherché :
 - Expérience médicale non requise
 
 📩 Envoyez votre CV à newstartcvresume@gmail.com (objet : MC-MANAGER-01)
-👉 https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```
 
 ## WhatsApp (groupes et statut)
@@ -109,5 +109,5 @@ Profil recherché :
 ```
 *On recrute* : Manager centre d'appels (FR/EN) à Marrakech (Temps plein, Fixe + commissions attractives).
 CV à newstartcvresume@gmail.com – réf. MC-MANAGER-01
-Détails : https://newstart-jobs.github.io/offres/MC-MANAGER-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-MANAGER-01.html
 ```

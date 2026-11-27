@@ -309,6 +309,8 @@ def main():
     (OUT / "sitemap.xml").write_text(sitemap(jobs), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    if CFG.get("domaine"):
+        (OUT / "CNAME").write_text(CFG["domaine"] + "\n", encoding="utf-8")
     kits = ROOT / "kits"
     kits.mkdir(exist_ok=True)
     for j in jobs:

@@ -1,6 +1,6 @@
 # Kit de publication — MC-DIRCO-01 · Directeur(trice) commercial(e) – clinique esthétique
 
-Lien de l'offre : https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+Lien de l'offre : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 
 ## Jobsquare.ma / Wzayef / Dreamjob.ma / ANAPEC (formulaire recruteur)
 
@@ -36,7 +36,7 @@ Avantages :
 - Poste de bras droit de la direction
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-DIRCO-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```
 
 ## Avito (catégorie Emploi et services > Offres d'emploi)
@@ -66,7 +66,7 @@ Avantages :
 - Poste de bras droit de la direction
 
 Pour postuler : envoyez votre CV à newstartcvresume@gmail.com avec la référence MC-DIRCO-01 en objet.
-Détails : https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```
 
 ## LinkedIn (post sur la page New Start et sur ton profil)
@@ -84,7 +84,7 @@ Le profil :
 
 💰 Fixe + commissions attractives
 📩 CV à newstartcvresume@gmail.com — réf. MC-DIRCO-01
-👉 https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 
 #emploi #recrutement #Maroc #Marrakech
 ```
@@ -108,7 +108,7 @@ Profil recherché :
 - Ouvert aux candidats de l'étranger (États-Unis, Canada…) et aux MRE
 
 📩 Envoyez votre CV à newstartcvresume@gmail.com (objet : MC-DIRCO-01)
-👉 https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+👉 https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```
 
 ## WhatsApp (groupes et statut)
@@ -116,5 +116,5 @@ Profil recherché :
 ```
 *On recrute* : Directeur(trice) commercial(e) – clinique esthétique à Marrakech (Temps plein, Fixe + commissions attractives).
 CV à newstartcvresume@gmail.com – réf. MC-DIRCO-01
-Détails : https://newstart-jobs.github.io/offres/MC-DIRCO-01.html
+Détails : https://jobs.newstartcareer.com/offres/MC-DIRCO-01.html
 ```
