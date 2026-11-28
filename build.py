@@ -124,6 +124,11 @@ def jsonld(j):
             "addressRegion": j.get("region", ""), "addressCountry": j["pays"]}},
         "directApply": False,
     }
+    adr = data["jobLocation"]["address"]
+    if j.get("code_postal"):
+        adr["postalCode"] = j["code_postal"]
+    if j.get("adresse"):
+        adr["streetAddress"] = j["adresse"]
     if j.get("date_fin"):
         data["validThrough"] = j["date_fin"] + "T23:59"
     if j.get("teletravail") == "distance":
