@@ -7,5 +7,6 @@
   "pays_actifs": [
     "MA"
   ],
-  "domaine": "jobs.newstartcareer.com"
+  "domaine": "jobs.newstartcareer.com",
+  "formulaire": "https://newstart-candidature.newstartcareer.workers.dev"
 }

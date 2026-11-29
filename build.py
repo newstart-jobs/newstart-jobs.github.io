@@ -320,6 +320,17 @@ def main():
     kits.mkdir(exist_ok=True)
     for j in jobs:
         (kits / f"{j['ref']}.md").write_text(kit(j), encoding="utf-8")
+    # Liens courts et stables vers le formulaire de candidature : /postuler (FR) et /apply (EN).
+    # Si le formulaire change d'adresse un jour, on ne change que config.json, jamais les liens déjà publiés.
+    if CFG.get("formulaire"):
+        for chemin, lg, txt in (("postuler", "fr", "Ouverture du formulaire de candidature…"), ("apply", "en", "Opening the application form…")):
+            cible = CFG["formulaire"].rstrip("/") + "/" + lg
+            (OUT / chemin).mkdir()
+            (OUT / chemin / "index.html").write_text(
+                f'<!doctype html><html lang="{lg}"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                f'<meta http-equiv="refresh" content="0; url={escape(cible)}"><link rel="canonical" href="{escape(cible)}">'
+                f'<title>NewStart</title></head><body><p><a href="{escape(cible)}">{txt}</a></p>'
+                f'<script>location.replace({json.dumps(cible)})</script></body></html>\n', encoding="utf-8")
     if CFG.get("google_verification"):
         name = CFG["google_verification"]
         (OUT / name).write_text(f"google-site-verification: {name}", encoding="utf-8")
