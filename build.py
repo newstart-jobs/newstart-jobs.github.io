@@ -331,6 +331,19 @@ def main():
                 f'<meta http-equiv="refresh" content="0; url={escape(cible)}"><link rel="canonical" href="{escape(cible)}">'
                 f'<title>NewStart</title></head><body><p><a href="{escape(cible)}">{txt}</a></p>'
                 f'<script>location.replace({json.dumps(cible)})</script></body></html>\n', encoding="utf-8")
+        # Liens personnels des relances : /p/#<id>-<clé> (espace du candidat) et /stop/#<id>-<clé> (désinscription).
+        # La clé reste après le # : elle n'est jamais envoyée à ce site, seulement au formulaire.
+        base = CFG["formulaire"].rstrip("/")
+        for chemin, cible in (("p", "/p/"), ("stop", "/desinscription/")):
+            (OUT / chemin).mkdir()
+            (OUT / chemin / "index.html").write_text(
+                '<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+                '<meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width,initial-scale=1">'
+                '<title>NewStart</title></head><body style="font-family:Arial,sans-serif;padding:24px">'
+                '<p id="m">Ouverture de votre espace NewStart… / Opening your NewStart profile…</p><script>'
+                f'var k=(location.hash||"").slice(1);if(/^[0-9]{{1,7}}-[A-Za-z0-9_-]{{10,64}}$/.test(k)){{location.replace({json.dumps(base + cible)}+k)}}'
+                'else{document.getElementById("m").textContent="Lien incomplet : copiez le lien entier depuis le mail. / Incomplete link: copy the full link from the email."}'
+                '</script></body></html>\n', encoding="utf-8")
     if CFG.get("google_verification"):
         name = CFG["google_verification"]
         (OUT / name).write_text(f"google-site-verification: {name}", encoding="utf-8")
