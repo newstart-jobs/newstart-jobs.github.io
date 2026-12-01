@@ -9,5 +9,7 @@
   ],
   "domaine": "jobs.newstartcareer.com",
   "formulaire": "https://newstart-candidature.newstartcareer.workers.dev",
-  "whatsapp": "https://wa.me/212711823138?text=Bonjour%20NewStart%2C%20je%20souhaite%20postuler%20%C3%A0%20une%20offre."
+  "whatsapp": "https://wa.me/212711823138?text=Bonjour%20NewStart%2C%20je%20souhaite%20postuler%20%C3%A0%20une%20offre.",
+  "recruteur": "NewStart Career",
+  "site_officiel": "https://newstartcareer.com"
 }
