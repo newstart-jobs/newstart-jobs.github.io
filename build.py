@@ -344,6 +344,16 @@ def main():
                 f'var k=(location.hash||"").slice(1);if(/^[0-9]{{1,7}}-[A-Za-z0-9_-]{{10,64}}$/.test(k)){{location.replace({json.dumps(base + cible)}+k)}}'
                 'else{document.getElementById("m").textContent="Lien incomplet : copiez le lien entier depuis le mail. / Incomplete link: copy the full link from the email."}'
                 '</script></body></html>\n', encoding="utf-8")
+    # Lien court WhatsApp : /whatsapp ouvre la conversation avec le bot, message déjà écrit (il doit garder « souhaite postuler »).
+    if CFG.get("whatsapp"):
+        cible = CFG["whatsapp"]
+        (OUT / "whatsapp").mkdir()
+        (OUT / "whatsapp" / "index.html").write_text(
+            f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
+            f'<meta http-equiv="refresh" content="0; url={escape(cible)}"><title>NewStart</title></head>'
+            f'<body style="font-family:Arial,sans-serif;padding:24px"><p><a href="{escape(cible)}">Ouvrir WhatsApp / Open WhatsApp</a></p>'
+            f'<script>location.replace({json.dumps(cible)})</script></body></html>\n', encoding="utf-8")
     if CFG.get("google_verification"):
         name = CFG["google_verification"]
         (OUT / name).write_text(f"google-site-verification: {name}", encoding="utf-8")
