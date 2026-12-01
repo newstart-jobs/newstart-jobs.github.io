@@ -345,7 +345,7 @@ def main():
                 f'<!doctype html><html lang="{lg}"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
                 f'<meta http-equiv="refresh" content="0; url={escape(cible)}"><link rel="canonical" href="{escape(cible)}">'
                 f'<title>NewStart</title></head><body><p><a href="{escape(cible)}">{txt}</a></p>'
-                f'<script>location.replace({json.dumps(cible)})</script></body></html>\n', encoding="utf-8")
+                f'<script>location.replace({json.dumps(cible)}+location.search)</script></body></html>\n', encoding="utf-8")
         # Liens personnels des relances : /p/#<id>-<clé> (espace du candidat) et /stop/#<id>-<clé> (désinscription).
         # La clé reste après le # : elle n'est jamais envoyée à ce site, seulement au formulaire.
         base = CFG["formulaire"].rstrip("/")
