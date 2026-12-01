@@ -75,6 +75,20 @@ def employer(j):
     return j.get("client") or CFG["client_confidentiel"]
 
 
+def recruteur():
+    """Pour Google Jobs et les agrégateurs : le recruteur affiché est NewStart Career (choix d'Audrey du 01/12/2026).
+    Le client reste décrit sans son nom dans le texte de l'offre."""
+    return CFG.get("recruteur") or CFG["nom"]
+
+
+def org_jsonld():
+    o = {"@type": "Organization", "name": recruteur()}
+    if CFG.get("site_officiel"):
+        o["sameAs"] = CFG["site_officiel"]
+    o["logo"] = f"{BASE}/logo.jpg"
+    return o
+
+
 def url(j):
     return f"{BASE}/offres/{j['ref']}.html"
 
@@ -118,7 +132,7 @@ def jsonld(j):
         "identifier": {"@type": "PropertyValue", "name": CFG["nom"], "value": j["ref"]},
         "datePosted": j["date_publication"],
         "employmentType": j["contrat"],
-        "hiringOrganization": {"@type": "Organization", "name": employer(j)},
+        "hiringOrganization": org_jsonld(),
         "jobLocation": {"@type": "Place", "address": {
             "@type": "PostalAddress", "addressLocality": j.get("ville", ""),
             "addressRegion": j.get("region", ""), "addressCountry": j["pays"]}},
@@ -213,7 +227,7 @@ def talent_feed(jobs):
         items.append(
             "<job>"
             f"<referencenumber>{cdata(j['ref'])}</referencenumber><title>{cdata(j['titre'])}</title>"
-            f"<company>{cdata(employer(j))}</company><city>{cdata(j.get('ville', ''))}</city>"
+            f"<company>{cdata(recruteur())}</company><city>{cdata(j.get('ville', ''))}</city>"
             f"<state>{cdata(j.get('region', ''))}</state><country>{cdata(j['pays'])}</country>"
             f"<dateposted>{cdata(j['date_publication'])}</dateposted><url>{cdata(url(j))}</url>"
             f"<description>{cdata(description_html(j))}</description>"
@@ -232,7 +246,7 @@ def jooble_feed(jobs):
             f'<job id="{escape(j["ref"])}">'
             f"<link>{cdata(url(j))}</link><name>{cdata(j['titre'])}</name>"
             f"<region>{cdata(lieu(j))}</region><salary>{cdata(salaire(j))}</salary>"
-            f"<description>{cdata(description_html(j))}</description><company>{cdata(employer(j))}</company>"
+            f"<description>{cdata(description_html(j))}</description><company>{cdata(recruteur())}</company>"
             f"<pubdate>{cdata(j['date_publication'])}</pubdate><updated>{cdata(date.today().isoformat())}</updated>"
             f"<expire>{cdata(j.get('date_fin', ''))}</expire><jobtype>{cdata(j['contrat'])}</jobtype>"
             "</job>")
@@ -244,7 +258,7 @@ def generic_feed(jobs):
     for j in jobs:
         items.append(
             "<job>"
-            f"<id>{cdata(j['ref'])}</id><title>{cdata(j['titre'])}</title><company>{cdata(employer(j))}</company>"
+            f"<id>{cdata(j['ref'])}</id><title>{cdata(j['titre'])}</title><company>{cdata(recruteur())}</company>"
             f"<url>{cdata(url(j))}</url><city>{cdata(j.get('ville', ''))}</city><region>{cdata(j.get('region', ''))}</region>"
             f"<country>{cdata(j['pays'])}</country><date>{cdata(j['date_publication'])}</date>"
             f"<expires>{cdata(j.get('date_fin', ''))}</expires><type>{cdata(j['contrat'])}</type>"
@@ -314,6 +328,7 @@ def main():
     (OUT / "sitemap.xml").write_text(sitemap(jobs), encoding="utf-8")
     (OUT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}/sitemap.xml\n", encoding="utf-8")
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
+    shutil.copy(ROOT / "assets" / "logo.jpg", OUT / "logo.jpg")
     if CFG.get("domaine"):
         (OUT / "CNAME").write_text(CFG["domaine"] + "\n", encoding="utf-8")
     kits = ROOT / "kits"
