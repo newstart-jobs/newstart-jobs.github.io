@@ -33,15 +33,15 @@ CONTRATS = {
 }
 TXT = {
     "fr": {"missions": "Missions", "profil": "Profil recherché", "avantages": "Avantages",
-           "postuler": "Postuler par e-mail", "salaire": "Salaire", "lieu": "Lieu",
+           "postuler": "Postuler", "salaire": "Salaire", "lieu": "Lieu",
            "contrat": "Contrat", "jusqu": "Candidatures jusqu'au", "ref": "Référence",
-           "aide": "Envoyez votre CV en pièce jointe. La référence de l'offre est déjà dans l'objet.",
+           "aide": "Le formulaire prend 2 minutes, CV en pièce jointe. Vous pouvez aussi envoyer votre CV par e-mail (référence de l'offre en objet) :",
            "toutes": "Toutes les offres", "teletravail": {"sur_site": "sur site", "hybride": "hybride",
                                                          "distance": "à distance"}},
     "en": {"missions": "Responsibilities", "profil": "Requirements", "avantages": "Benefits",
-           "postuler": "Apply by e-mail", "salaire": "Salary", "lieu": "Location",
+           "postuler": "Apply", "salaire": "Salary", "lieu": "Location",
            "contrat": "Employment type", "jusqu": "Apply by", "ref": "Reference",
-           "aide": "Attach your resume. The job reference is already in the subject line.",
+           "aide": "The form takes 2 minutes, resume attached. You can also e-mail your resume (job reference in the subject line):",
            "toutes": "All jobs", "teletravail": {"sur_site": "on-site", "hybride": "hybrid",
                                                 "distance": "remote"}},
 }
@@ -163,6 +163,12 @@ def mailto(j):
     return f"mailto:{CFG['email_candidatures']}?subject={quote(subject)}"
 
 
+def postuler(j):
+    """Formulaire de candidature de l'appli (remplace l'e-mail, décision du 29/11), provenance « site » notée."""
+    chemin = "postuler" if j["langue"] == "fr" else "apply"
+    return f"{BASE}/{chemin}?src=site&ref={quote(str(j.get('besoin') or j['ref']))}"
+
+
 def page(title, body, lang="fr", head_extra="", desc=""):
     return f"""<!DOCTYPE html>
 <html lang="{lang}"><head><meta charset="utf-8">
@@ -188,8 +194,8 @@ def job_page(j):
     body = (f"<p class='meta'><a href='{BASE}/'>← {t['toutes']}</a></p>"
             f"<h1>{html.escape(j['titre'])}</h1><p class='meta'>{html.escape(employer(j))}</p>"
             f"<p class='meta'>{'<br>'.join(meta)}</p>{description_html(j)}"
-            f"<a class='btn' href='{mailto(j)}'>{t['postuler']}</a>"
-            f"<p class='note'>{t['aide']}<br>{CFG['email_candidatures']}</p>")
+            f"<a class='btn' href='{postuler(j)}'>{t['postuler']}</a>"
+            f"<p class='note'>{t['aide']}<br><a href='{mailto(j)}'>{CFG['email_candidatures']}</a></p>")
     head = (f'<link rel="canonical" href="{url(j)}">'
             f'<script type="application/ld+json">\n{jsonld(j)}\n</script>')
     return page(f"{j['titre']} – {lieu(j)}", body, j["langue"], head, j["resume"])
