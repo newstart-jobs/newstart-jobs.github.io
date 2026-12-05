@@ -313,21 +313,43 @@ def kit(j):
 
 
 def sitemap(jobs):
-    urls = [f"<url><loc>{BASE}/</loc></url>"] + [
+    urls = [
         f"<url><loc>{escape(url(j))}</loc><lastmod>{j['date_publication']}</lastmod></url>" for j in jobs]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + "".join(urls) + "</urlset>\n")
 
 
+VITRINE = "https://www.newstartcareer.com"
+
+
+def redirection(cible, lang="fr", cible_en=None):
+    """Page de renvoi (jobs. est une coulisse depuis le 05/12 : la vitrine est www.newstartcareer.com).
+    Pas de JobPosting ici, pour éviter les doublons dans Google for Jobs : le nouveau site les porte."""
+    js = (f"var c={json.dumps(cible)};" + (f"if(!/^fr/i.test(navigator.language||'')){{c={json.dumps(cible_en)}}}" if cible_en else "")
+          + "location.replace(c);")
+    return (f'<!doctype html><html lang="{lang}"><head><meta charset="utf-8"><meta name="robots" content="noindex">'
+            f'<meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(CFG["recruteur"])}</title>'
+            f'<link rel="canonical" href="{html.escape(cible)}"><meta http-equiv="refresh" content="0; url={html.escape(cible)}">'
+            f'<script>{js}</script></head><body style="font-family:Arial,sans-serif;padding:24px">'
+            f'<p><a href="{html.escape(cible)}">Voir nos offres sur newstartcareer.com</a>'
+            + (f' · <a href="{html.escape(cible_en)}">See our jobs</a>' if cible_en else "") + "</p></body></html>\n")
+
+
 def main():
-    jobs = load_jobs()
+    tous = load_jobs()
+    # Offres de l'appli (NS-0XX, champ « besoin ») : leur vraie page est sur www.newstartcareer.com, ici un simple renvoi.
+    appli = [j for j in tous if j.get("besoin")]
+    jobs = [j for j in tous if not j.get("besoin")]
     if OUT.exists():
         shutil.rmtree(OUT)
     (OUT / "offres").mkdir(parents=True)
     (OUT / "feeds").mkdir()
-    (OUT / "index.html").write_text(index_page(jobs), encoding="utf-8")
+    (OUT / "index.html").write_text(redirection(VITRINE + "/fr/careers/", "fr", VITRINE + "/en/careers/"), encoding="utf-8")
     for j in jobs:
         (OUT / "offres" / f"{j['ref']}.html").write_text(job_page(j), encoding="utf-8")
+    for j in appli:
+        (OUT / "offres" / f"{j['ref']}.html").write_text(
+            redirection(f"{VITRINE}/{j['langue']}/careers/{j['ref'].lower()}/", j["langue"]), encoding="utf-8")
     (OUT / "feeds" / "talent.xml").write_text(talent_feed(jobs), encoding="utf-8")
     (OUT / "feeds" / "jooble.xml").write_text(jooble_feed(jobs), encoding="utf-8")
     (OUT / "feeds" / "jobs.xml").write_text(generic_feed(jobs), encoding="utf-8")
